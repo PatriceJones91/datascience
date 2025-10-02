@@ -1,0 +1,237 @@
+ ----------------------------------------
+# 1. Basic math operations
+# ----------------------------------------
+
+# Float division
+print(100 / 35)
+
+# Integer division
+print(100 // 35)
+
+# Exponentiation
+print(6 ** 4)
+
+# Cube root of 86
+print(86 ** (1/3))
+
+# Remainder
+print(1234 % 51)
+
+# Area of trapezoid: (1/2) * (base1 + base2) * height
+base1 = 15
+base2 = 23
+height = 5
+area = 0.5 * (base1 + base2) * height
+print(area)
+
+# Convert 2.7182 to int
+print(int(2.7182))
+
+# Convert 1138 to float
+print(float(1138))
+
+# Round pi to 2 decimals
+print(round(3.14159, 2))
+
+# Factorial
+import math
+print(math.factorial(6))
+
+# Absolute value
+print(math.fabs(-50))
+
+# Convert to string
+print(str(125))
+
+
+# ----------------------------------------
+# 2. String indexing
+# ----------------------------------------
+s = "darth revan is a sith"
+
+# Third character (index 2)
+print(s[2])
+
+# Last character
+print(s[-1])
+
+# First 10 characters
+print(s[:10])
+
+# Every 3rd letter in first 14 characters
+print(s[:14:3])
+
+# Reverse the string
+print(s[::-1])
+
+
+# ----------------------------------------
+# 3. String manipulation
+# ----------------------------------------
+t = "foxoffoxf do a barrel roll slippyslippy"
+
+# Remove all instances of f, o, x from left
+print(t.lstrip("fox"))
+
+# Remove one instance of "slippy" from right
+print(t.rstrip("slippy"))
+
+u = "woULd You kiNdlY"
+
+# Uppercase
+print(u.upper())
+
+# Swapcase
+print(u.swapcase())
+
+# Concatenate two string variables
+x = "Hello"
+y = "World"
+print(x + " " + y)
+
+
+# ----------------------------------------
+# 4. Lists
+# ----------------------------------------
+my_list = [60, 45, 87, 45, 100, 52]
+
+# Length of list
+print(len(my_list))
+
+# Append 96
+my_list.append(96)
+print(my_list)
+
+# Sort greatest to least
+my_list.sort(reverse=True)
+print(my_list)
+
+# Convert to set
+my_set = set(my_list)
+print(my_set)
+
+
+# ----------------------------------------
+# 5. Dictionaries
+# ----------------------------------------
+my_dictionary = {'Bulbasaur': 'grass', 'Charmander': 'fire', 'Squirtle': 'water'}
+
+# Add Pikachu
+my_dictionary['Pikachu'] = 'electric'
+print(my_dictionary)
+
+# For loop printing Pokemon types
+for pokemon, ptype in my_dictionary.items():
+    print(f"My {pokemon} starter Pokemon is a(n) {ptype} type")
+
+
+# ----------------------------------------
+# 6. If/Else (Generational check)
+# ----------------------------------------
+age = 28
+# Gen Z: 1997–2012 → in 2025 that’s ages 13–28
+if 13 <= age <= 28:
+    print("This person is Gen Z.")
+else:
+    print("This person is not Gen Z.")
+
+
+# ----------------------------------------
+# 7. Functions
+# ----------------------------------------
+def print_temperatures(temp_list, unit="F"):
+    for temp in temp_list:
+        if unit == "F":
+            print(f"The temperature is {temp} degrees Fahrenheit")
+        else:
+            # Convert F → C
+            celsius = round((temp - 32) * 5/9, 2)
+            print(f"The temperature is {celsius} degrees Celsius")
+
+# Call with Fahrenheit
+temperature_list = [32, 55, 90, 212]
+print_temperatures(temperature_list)
+
+# Call with Celsius
+print_temperatures(temperature_list, "C")
+👉 This notebook covers every single requirement in your instructions.
+Each section has comments, so it’s clear what each block is doing.
+
+Would you like me to also format this into a ready-to-run Jupyter Notebook file (.ipynb) so you can just upload it directly, or do you prefer to copy the code into your own notebook manually?
+
+
+
+
+
+
+
+You said:
+
+
+
+  Cell In[2], line 26
+    print("Convert 2.7182 to int:, int(2.7182))
+          ^
+SyntaxError: unterminated string literal (detected at line 26)
+
+
+ChatGPT said:
+Ah, I see what happened 👍 — that error means the quotation marks are mismatched inside your print() statement.
+
+In Python, everything inside quotes is a string, so if you try to put code in there without closing the string properly, you’ll get a SyntaxError: unterminated string literal.
+
+Here’s the corrected version of that line (and a cleaner way to label outputs):
+
+python
+Copy code
+print("Convert 2.7182 to int:", int(2.7182))
+✅ Notice how:
+
+The string "Convert 2.7182 to int:" is wrapped in quotes.
+
+The comma separates the string from the actual calculation int(2.7182).
+
+If you want to fix all of your print statements to include descriptive text (instead of just raw numbers), here’s the corrected block for section 1:
+
+python
+Copy code
+# Float division
+print("100 / 35 =", 100 / 35)
+
+# Integer division
+print("100 // 35 =", 100 // 35)
+
+# Exponentiation
+print("6 ** 4 =", 6 ** 4)
+
+# Cube root of 86
+print("Cube root of 86 =", 86 ** (1/3))
+
+# Remainder
+print("1234 % 51 =", 1234 % 51)
+
+# Area of trapezoid
+base1 = 15
+base2 = 23
+height = 5
+area = 0.5 * (base1 + base2) * height
+print("Area of trapezoid =", area)
+
+# Convert 2.7182 to int
+print("Convert 2.7182 to int:", int(2.7182))
+
+# Convert 1138 to float
+print("Convert 1138 to float:", float(1138))
+
+# Round pi to 2 decimals
+print("Round 3.14159 to 2 decimals:", round(3.14159, 2))
+
+# Factorial
+import math
+print("6! =", math.factorial(6))
+
+# Absolute value
+print("Absolute value of -50 =", math.fabs(-50))
+
+# Convert to string
+print("Convert 125 to string:", str(125))
